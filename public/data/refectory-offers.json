@@ -1,5 +1,33 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://www.refectory.fr/conditions-des-offres-en-cours",
-  "offers": []
+  "offers": [
+    {
+      "id": "refectory-2026-12-03-2026-12-04-12088f98dd8a",
+      "originalText": "Du 03/12/2026 au 04/12/2026, bénéficiez d’un code promo d'1€ de réduction immédiate en indiquant le code reçu par mail ou push. L’offre est valable uniquement si le panier est composé à minima d’une entrée de la catégorie “L’atelier des merveilles” pour un montant minimum de 8€90 sur www.refectory.fr. ou l’application.. Le code n’est ni échangeable, ni remboursable, ni cumulable avec d’autres offres en cours. Le code est valable une fois par client. Le code est valable uniquement pour les secteurs suivants : Bordeaux, Nantes, Rennes, Nice, Marseille, Toulouse, Montpellier, Lille, Avelin, Rouen et Caen",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
+      "code": "",
+      "codeSource": null,
+      "confirmationCount": 0,
+      "discountLabel": "1 € offerts",
+      "minimumOrderLabel": "8,90 €",
+      "cities": [
+        "Bordeaux",
+        "Nantes",
+        "Rennes",
+        "Nice",
+        "Marseille",
+        "Toulouse",
+        "Montpellier",
+        "Lille",
+        "Avelin",
+        "Rouen",
+        "Caen"
+      ],
+      "scope": "toulouse",
+      "isCurrentlyValid": true,
+      "requiresCode": true
+    }
+  ]
 }
